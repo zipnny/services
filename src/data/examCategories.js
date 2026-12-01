@@ -1,0 +1,51 @@
+/** Stable exam-category codes (keep in sync with web/src/mocks/examCategories.ts). */
+const EXAM_CATEGORIES = [
+  'school',
+  'cbse',
+  'icse',
+  'state_board',
+  'nios',
+  'jee_main',
+  'jee_advanced',
+  'neet_ug',
+  'neet_pg',
+  'cuet_ug',
+  'cuet_pg',
+  'bitsat',
+  'clat',
+  'ailet',
+  'nda',
+  'cds',
+  'nift',
+  'upsc_cse',
+  'state_psc',
+  'ssc_cgl',
+  'ssc_chsl',
+  'ssc_gd',
+  'ssc_mts',
+  'ssc_cpo',
+  'banking_ibps_po',
+  'banking_ibps_clerk',
+  'banking_sbi_po',
+  'banking_sbi_clerk',
+  'banking_rrb',
+  'rbi_grade_b',
+  'insurance_lic',
+  'railway_ntpc',
+  'railway_group_d',
+  'railway_alp',
+  'ctet',
+  'ugc_net',
+  'police',
+  'ssc',
+  'banking',
+  'jee',
+  'neet',
+  'custom',
+]
+
+const EXAM_CATEGORY_PICKER = EXAM_CATEGORIES.filter(
+  (c) => !['ssc', 'banking', 'jee', 'neet'].includes(c)
+)
+
+module.exports = { EXAM_CATEGORIES, EXAM_CATEGORY_PICKER }

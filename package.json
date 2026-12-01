@@ -1,0 +1,26 @@
+{
+  "name": "exam-portal-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Exam portal API (in-memory) — login + Super Admin first",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "smoke": "node scripts/smoke.js",
+    "smoke:authz": "node scripts/smoke-authz.js",
+    "db:create": "bash scripts/create-db.sh",
+    "db:schema": "psql \"${DATABASE_URL:-dbname=exam_portal}\" -v ON_ERROR_STOP=1 -f scripts/create-schema.sql",
+    "db:seed": "node scripts/seed-super-admin.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.23.1"
+  }
+}
